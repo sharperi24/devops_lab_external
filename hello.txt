@@ -2,3 +2,5 @@ yellow
 red
 orange 
 blue
+silver
+gold
